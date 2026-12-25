@@ -1,0 +1,10 @@
+{
+  "description": "A personalized pastel wonderland for Broski, with playful mini-games, a mood garden, a virtual kitten, heartfelt surprises, and an interactive Christmas celebration.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
